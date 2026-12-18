@@ -166,7 +166,7 @@ def main():
 
     tracker.update(download)
     L = [f"# Trade ideas - {today}", "",
-         f"Each trade is a flat ~${POSITION_USD:,.0f} ({'fractional shares' if FRACTIONAL else 'whole shares, so real stop orders work'}); account ${ACCOUNT:,.0f}, so no more than ~{int(ACCOUNT // POSITION_USD)} open at once.",
+         f"Each trade is a flat ~${POSITION_USD:,.0f} ({'fractional shares' if FRACTIONAL else 'whole shares, so real stop orders work'}); keep roughly 5-10 trades open at most.",
          f"Market trend (SPY above 50-day avg): {'healthy' if bull else 'WEAK - breakout-style setups are switched off'}", ""]
     if gate is None and not override:
         L += ["**The backtest hasn't been run yet, so price-based setups are switched off.** "

@@ -6,7 +6,7 @@ import os, time, datetime as dt
 import xml.etree.ElementTree as ET
 import requests
 
-UA = os.getenv("SEC_USER_AGENT", "trading-scanner personal-use alvinpan4@gmail.com")
+UA = os.getenv("SEC_USER_AGENT", "trading-scanner personal-use")
 HEAD = {"User-Agent": UA, "Accept-Encoding": "gzip, deflate"}
 
 
